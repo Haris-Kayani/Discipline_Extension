@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Mode</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1>⛔ Focus Mode</h1>
+    </header>
+
+    <!-- Focus Mode Toggle -->
+    <section class="section">
+      <div class="toggle-row">
+        <span class="label">Focus Mode</span>
+        <label class="toggle">
+          <input type="checkbox" id="focusToggle">
+          <span class="slider"></span>
+        </label>
+      </div>
+      <p id="statusText" class="status-text">Off</p>
+    </section>
+
+    <!-- Timer Section -->
+    <section class="section">
+      <h2>⏱️ Timer</h2>
+      <div id="timerDisplay" class="timer-display">--:--</div>
+      <div class="timer-controls">
+        <input 
+          type="number" 
+          id="timerInput" 
+          min="1" 
+          max="120" 
+          value="25" 
+          class="timer-input"
+        >
+        <span class="timer-label">minutes</span>
+      </div>
+      <div class="button-row">
+        <button id="startTimerBtn" class="btn btn-primary">Start</button>
+        <button id="stopTimerBtn" class="btn btn-secondary" disabled>Stop</button>
+      </div>
+    </section>
+
+    <!-- Whitelist Section -->
+    <section class="section">
+      <h2>✅ Allowed Sites</h2>
+      <div class="add-domain">
+        <input 
+          type="text" 
+          id="domainInput" 
+          placeholder="example.com" 
+          class="domain-input"
+        >
+        <button id="addDomainBtn" class="btn btn-small">Add</button>
+      </div>
+      <ul id="whitelistDisplay" class="whitelist">
+        <!-- Populated by JavaScript -->
+      </ul>
+    </section>
+
+    <!-- Stats Section (Nice to Have) -->
+    <section class="section stats-section">
+      <h2>📊 Today's Stats</h2>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-value" id="blockedCount">0</span>
+          <span class="stat-label">Blocked</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

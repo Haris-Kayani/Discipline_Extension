@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Mode Active</title>
+  <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Main Icon -->
+    <div class="icon">⛔</div>
+    
+    <!-- Main Message -->
+    <h1>Focus Mode Active</h1>
+    <p class="subtitle">This site is blocked during your focus session.</p>
+    
+    <!-- Blocked URL Display -->
+    <div class="blocked-url">
+      <span class="label">Blocked:</span>
+      <span id="blockedDomain" class="domain">-</span>
+    </div>
+    
+    <!-- Timer Display -->
+    <div class="timer-section">
+      <p class="timer-label">Time Remaining</p>
+      <div id="timerDisplay" class="timer">--:--</div>
+    </div>
+    
+    <!-- Motivational Quote -->
+    <div class="quote">
+      <p id="quoteText">"The secret of getting ahead is getting started."</p>
+      <p class="quote-author">— Mark Twain</p>
+    </div>
+    
+    <!-- Action Buttons -->
+    <div class="actions">
+      <button id="goBackBtn" class="btn btn-primary">← Go Back</button>
+      <button id="openPopupBtn" class="btn btn-secondary">Open Extension</button>
+    </div>
+    
+    <!-- Footer Note -->
+    <p class="footer-note">
+      You can modify your whitelist or disable Focus Mode from the extension popup.
+    </p>
+  </div>
+
+  <script src="blocked.js"></script>
+</body>
+</html>
